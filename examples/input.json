@@ -1,0 +1,17 @@
+{
+  "connected": "12:00:00",
+  "updates": [
+    {
+      "at": "12:01:00",
+      "recording": false
+    },
+    {
+      "at": "12:04:00",
+      "recording": true
+    },
+    {
+      "at": "12:05:00",
+      "recording": true
+    }
+  ]
+}

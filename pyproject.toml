@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "live-audit-start-marker"
+description = "Live Audit Start Marker"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+live-audit-start-marker = "live_audit_start_marker:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["live_audit_start_marker"]

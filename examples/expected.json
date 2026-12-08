@@ -1,0 +1,25 @@
+[
+  {
+    "at": "12:01:00",
+    "status": "not-observed",
+    "started": null
+  },
+  {
+    "at": "12:04:00",
+    "status": "partial",
+    "started": "12:04:00",
+    "uncovered": [
+      "12:00:00",
+      "12:04:00"
+    ]
+  },
+  {
+    "at": "12:05:00",
+    "status": "partial",
+    "started": "12:04:00",
+    "uncovered": [
+      "12:00:00",
+      "12:04:00"
+    ]
+  }
+]
